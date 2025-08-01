@@ -1,93 +1,109 @@
 <!doctype html>
 	<head>
-		<title> Danann De Alba | Student Page </title>
-		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<title> Danann De Alba | Works </title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1" >
+		<meta name="description" content="Portfolio website showcasing Danann De Alba's creative work, philosophy and relevant skills, covering architecture, graphic design, fabrication and photography." >
+		<meta name="keywords" content="Danann De Alba, Portfolio, Architecture, Design, Photography, Fabrication, BArch" >
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,200;0,300;0,400;0,600;1,200;1,300&display=swap" rel="stylesheet">
+		
+		<link rel="stylesheet" href="style.css">
+
 		<style>
-			strong { background-color:gray; color:whitesmoke; font-size:2em;}
-			img { height:200px; width:auto; }
-			#content {width:900px;margin:auto;}
-			.section {display:flex;width:900px;padding:10px;}
-			.element {width:440px;margin:20px;}
-			@media (max-width:767px) {
-				body {width:100%;}
-				#content {width:90%; margin:auto;}
-				.section {display:flex; flex-direction:column; width:95%; margin:auto;}
-				.element {width:100%; margin:20px auto;}
-				}
+
+			body {overflow:hidden;}
+			
+			#home_img {
+	        width:100%;
+	        height:100vh;
+	        background-image: url("home_img.png");
+	        background-size: cover;
+	        background-position:center;
+	        }
+
+
 		</style>
 	</head>
 	<body>
-		<!-- Start of Body -->
-		<div id="content">
-			<h1> Danann Paris De Alba</h1>
-			<a href="mailto:ddealba@usc.edu">ddealba@usc.edu</a>
-			<hr>
-			<div class="section">
+		<div id="container">
 
-				<div class="element">
-					<h2> Favorites </h2>
-					<p> Favorite Color </p>
-					<p> <strong> _grey_ </strong> </p>
-					<p> Favorite Website </p>
-					<p> <a href="https://en.wikipedia.org/wiki/Main_Page" target="blank"> Wikipedia: The Free Encyclopedia </a> </p>
-					<img src="/itp104-submissions-DanannParis/roland-losslein-X7Res52lR3c-unsplash.jpg" alt="Hiking, Walking, Exploring  |  Image Source: Unsplash" >
+
+
+			<div id="header">
+
+				<div id="logotype">
+					<h1> <a href="homepage.html"> DANANN DE ALBA | WORKS </a></h1>
 				</div>
 
-				<div class="element">
-					<h2> Current Enrollment </h2>
-						<ul>
-							<li> ARCH 502A: Architecture Thesis Studio </li>
-							<li> ARCH 526: Professional Practice: Legal and Economic Context, Project Documentation </li>
-							<li> NAUT 301: Seamanship and Navigation </li>
-							<li> PHYS 200: The Physics and Technology of Energy </li>
-							<li> ITP 104: Introduction to Web Development </li>
-						</ul>
+				<div id="nav_menu" onclick='menu_active()'>
+					<a href="#home"><img id="menu_symbol" src='media/menu_FILL0_wght400_GRAD0_opsz48.svg' alt='navigation menu'></a>
 				</div>
 
-			</div>
+				<div id="nav_bar">
+					<div id='work_sm'>
 
-			<hr>
+						<a href='javascript: void(0)'> WORK </a>
 
-			<div class="section">
+					</div>
+					<a href='about.html'> ABOUT </a>
+					<a href='contact.html'> CONTACT </a>
 
-				<div class="element">
+					<div id='work_sm_deploy'>
+					
+						<a href='work_architecture.html'> ARCHITECTURE </a>
+						<a href='work_design.html'> DESIGN </a>
+						<!-- <a href='work_photography.html'> PHOTOGRAPHY </a> -->
+						<a href='work_research.html'> WRITING </a>
 
-					<h2> Assignments </h2>
-						<ol>
-							<li> <a href="/itp104-submissions-DanannParis/assignment_01.html"> Assignment 1: Web Resume </a> </li>
-							<li> <a href="/itp104-submissions-DanannParis/Assignment_02/assignment_02.html"> Assignment 2: Interest Page </a> </li>
-							<li> <a href="/itp104-submissions-DanannParis/Assignment_03/assignment_03.html"> Assignment 3: Updated Interest Page </a> </li>
-							<li> <a href="/itp104-submissions-DanannParis/Assignment_04/assignment_04.html"> Assignment 4: Calendar </a> </li>
-							<li> <a href="/itp104-submissions-DanannParis/Assignment_05/assignment_05.html"> Assignment 5: Interest Page Gallery </a> </li>
-							<li> <a href="/itp104-submissions-DanannParis/Assignment_06/assignment_06.html"> Assignment 6: Interest Page Update </a> </li>
-							<li> <a href="/itp104-submissions-DanannParis/Assignment_07/assignment_07.html"> Assignment 7: Project Proposal </a> </li>
-							<li> <a href="/itp104-submissions-DanannParis/Assignment_08/assignment_08.html"> Assignment 8: Homepage </a> </li>
-							<li> <a href="/itp104-submissions-DanannParis/Assignment_09/assignment_09.html"> Assignment 9: Second Page </a> </li>
-							<li> <a href="/itp104-submissions-DanannParis/FinalProject/homepage.html"> Final Project Homepage</a> </li>
-							<li> <a href="/itp104-submissions-DanannParis/FinalProject/project_summary.html"> Final Project Summary </a> </li>
+					</div>
 
-
-						</ol>
-				</div>
-
-				<div class="element">
-					<h2> Labs </h2>
-						<ul>
-							<li> <a href="index.html"> Lab 2: Student Page </a> </li>
-							<li> <a href="Lab_03/web_resume.html"> Lab 3: Updated Resume </a> </li>
-							<li> <a href="index.html"> Lab 4: Updated Student Page </a> </li>
-							<li> <a href="Lab_05/Lab_05.html"> Lab 5: Form </a> </li>
-							<li> <a href="Lab_06/gallery.html"> Lab 6: Gallery </a> </li>
-							<li> <a href="Lab_07/lab_07.html"> Lab 7: Puzzle </a> </li>
-							<li> <a href="index.html"> Lab 8: Updated Student Page </a> </li>
-							<li> <a href="Lab_09/lab_09.html"> Lab 9: Landing Page </a> </li>
-							<li> <a href="Lab_10/lab_10.html"> Lab 10: CSS Effects </a> </li>
-							<li> <a href="Lab_11/lab_11.html"> Lab 11: Javascript Plugin </a> </li>
-						</ul>
 				</div>
 
 			</div>
 
+			<div id='nm_links'>
+
+				<a href='work_mobile.html'> WORK </a>
+				<a href='about.html'> ABOUT </a>
+				<a href='contact.html'> CONTACT </a>
+
+			</div>
+
+
+
+
+			<div id="home_img">
+				
+			</div>
 		</div>
 
+
+
+	<script>
+		
+		function menu_active() {
+			var menu_condition = document.getElementById('menu_symbol');
+            if (menu_condition.src.match("media/close_FILL0_wght400_GRAD0_opsz48.svg")) {
+                menu_condition.src = "media/menu_FILL0_wght400_GRAD0_opsz48.svg";
+            	}
+            else {
+                menu_condition.src = "media/close_FILL0_wght400_GRAD0_opsz48.svg";
+           		 }
+           	var x = document.getElementById('nm_links');
+            if (x.style.display === "block")  {
+                x.style.display = "none";
+            	}
+            else {
+                 x.style.display = "block";
+           		 }
+        	}	
+
+	</script>
+
+
 	</body>
+
